@@ -1,5 +1,6 @@
-Welcome to the rust-brighton-embedded-leds wiki!
+# Embedded Rust Brighton Wiki
 
 Contents:
+* [[resources]] including documentation links
 * [[debugging]]
 * 
